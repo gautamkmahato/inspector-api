@@ -32,3 +32,5 @@ create table public.assets (
     references public.users(id)
     on delete cascade
 );
+
+https://inspector-api-ruby.vercel.app/
